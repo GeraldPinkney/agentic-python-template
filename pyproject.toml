@@ -12,7 +12,7 @@ my-project = "my_package.cli:main"
 
 [dependency-groups]
 dev = [
-  "mypy>=1.14",
+  "mypy>=2.5.0",
   "pip-audit>=2.8",
   "pytest>=8.3",
   "pytest-cov>=6.0",
